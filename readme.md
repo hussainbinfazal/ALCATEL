@@ -141,4 +141,4 @@ Tested successfully on multiple Nokia/Alcatel-Lucent router models. Feel free to
 
 ---
 
-**Status**: ✅ Tested and verified on 3+ devices
+**Status**: 
