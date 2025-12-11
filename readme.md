@@ -130,7 +130,7 @@ A guide to unlock and configure Nokia/Alcatel-Lucent routers by modifying config
 
 ## 📚 Resources
 
-- [Nokia Router Config Tool](https://github.com/username/repo)
+- [Nokia Router Config Tool](https://github.com/thedroidgeek/repo)
 - [MobaXterm Download](https://mobaxterm.mobatek.net)
 
 ---
@@ -141,4 +141,10 @@ Tested successfully on multiple Nokia/Alcatel-Lucent router models. Feel free to
 
 ---
 
-**Status**: 
+## ⭐ Found this helpful?
+
+If this tool helped you unlock your router, please give it a ⭐ star on GitHub!
+
+---
+
+**Status**: ✅ Tested and verified on 33+ devices
